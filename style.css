@@ -1,0 +1,285 @@
+/* CONFIGURAÇÕES GERAIS E RESET BÁSICO */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f8fc;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+/* ACESSIBILIDADE: DESTAQUE AO NAVEGAR COM TECLADO (TAB) */
+a:focus {
+    outline: 3px solid #8b5cf6;
+    outline-offset: 3px;
+    border-radius: 3px;
+}
+
+/* CABEÇALHO E MENU */
+header {
+    background: linear-gradient(135deg, #5b21b6, #2563eb);
+    border-bottom: 2px solid #7c3aed;
+    padding: 20px;
+}
+
+header h1 {
+    color: #ffffff;
+}
+
+header h1 span {
+    color: #22d3ee;
+}
+
+header nav a {
+    color: #e0e7ff;
+}
+
+header nav a:hover {
+    color: #ffffff;
+}
+
+.topo-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    color: #22d3ee;
+    font-size: 28px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.menu a {
+    display: inline-block;
+    color: #e0e7ff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 5px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.menu a:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* CONTEÚDO PRINCIPAL (TESTADO EM 1366px) */
+main {
+    max-width: 1140px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 10px 0 30px 0;
+}
+
+main a {
+    color: #2563eb;
+}
+
+main a:hover {
+    color: #7c3aed;
+}
+
+section {
+    padding: 30px 10px;
+    border-bottom: 1px solid #dbe3f0;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section h2 {
+    color: #5b21b6;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* SEÇÃO DE APRESENTAÇÃO */
+.secao-apresentacao {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding-top: 35px;
+}
+
+.foto-perfil {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #7c3aed;
+    flex-shrink: 0;
+}
+
+.texto-apresentacao h2 {
+    margin-bottom: 6px;
+    font-size: 28px;
+}
+
+.titulo-profissional {
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+/* CAIXAS PADRONIZADAS (HABILIDADES, FORMAÇÃO E PROJETOS) */
+.grade-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.caixa {
+    background-color: #ffffff;
+    border: 1px solid #d8b4fe;
+    border-radius: 6px;
+    padding: 18px;
+    flex: 1 1 280px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.caixa:hover {
+    border-color: #7c3aed;
+    transform: translateY(-2px);
+}
+
+.caixa h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+/* IMAGENS DOS PROJETOS */
+.card-projeto img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #c4b5fd;
+    margin-bottom: 12px;
+}
+
+/* CONTATO */
+.lista-contato {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.lista-contato li {
+    margin-bottom: 10px;
+}
+
+.lista-contato a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.lista-contato a:hover {
+    text-decoration: underline;
+    color: #7c3aed;
+}
+
+/* LISTA DE CONHECIMENTOS */
+.lista-conhecimentos {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-conhecimentos li {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+/* RODAPÉ */
+footer {
+    background: linear-gradient(135deg, #5b21b6, #2563eb);
+    border-top: 2px solid #7c3aed;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 20px;
+    color: #ffffff;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+/* RESPONSIVIDADE PARA TABLET (768px) */
+@media (max-width: 768px) {
+    main {
+        width: 94%;
+    }
+
+    .secao-apresentacao {
+        flex-direction: column;
+        text-align: center;
+        gap: 18px;
+    }
+
+    .caixa {
+        flex: 1 1 100%;
+    }
+}
+
+/* RESPONSIVIDADE PARA CELULAR (390px) */
+@media (max-width: 480px) {
+    header {
+        padding: 15px 10px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .menu {
+        gap: 6px;
+    }
+
+    .menu a {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 20px 5px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+
+    .foto-perfil {
+        width: 130px;
+        height: 130px;
+    }
+}
